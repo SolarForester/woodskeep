@@ -1,2 +1,97 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Writing Desk · What the Woods Keep</title><link rel="stylesheet" href="styles.css"></head><body class="page-art page-write"><header class="topbar"><a class="wordmark" href="index.html">✳ What the Woods Keep</a><nav><a href="index.html">Threshold</a><a href="forces.html">Forces</a><a href="seasons.html">Seasons</a><a href="writings.html">Writings</a><a href="sky.html">Sky &amp; study</a><a href="art.html">Art</a><a href="formation.html">Formation</a><a href="library.html">Library</a><a href="write.html">Writing desk</a></nav></header><main class="desk-page"><section class="section-wrap"><div class="section-label">THE NOTEBOOK · YOUR WORDS</div><h1 class="desk-title">Catch it<br><em>while it’s here.</em></h1><p class="desk-lede">No opening paragraph required. Start with the thing you keep circling. Your drafts save in this browser; export the archive to keep a copy somewhere safe.</p><div class="desk-grid"><section class="editor"><div class="draft-tools"><button id="new-draft">New note</button><button id="export-all">Export archive</button><label class="import-button">Import archive<input id="import-all" type="file" accept="application/json"></label></div><div id="draft-list" class="draft-list" aria-label="Saved drafts"></div><label for="draft-title">Title, question, or first words</label><input id="draft-title" placeholder="What was I thinking about?" maxlength="120"><div class="editor-meta"><label for="draft-body">Write here</label><span id="word-count">0 words</span></div><textarea id="draft-body" placeholder="Start in the middle if that is where you are."></textarea><div class="editor-tools"><button id="save-draft">Save now</button><button id="download-draft">Download this note (.md)</button><button id="delete-draft">Delete note</button><span id="save-state" role="status">Saved locally in this browser</span></div></section><aside class="desk-guide"><span class="guide-number">A NOTE TO MYSELF</span><h2>It can be<br><em>unfinished.</em></h2><p>Keep the sentence that embarrasses you. Keep the doubt beside the conviction. If a thought disappears, write what you remember of its shape.</p><hr><span class="guide-number">WHEN IT IS READY</span><p>Download Markdown. Copy <code>writing-template.html</code>, paste in your words, and add a link in <code>writings.html</code>. Your phrasing stays yours; the template only gives it a page.</p><hr><a href="writings.html">Open the public notebook ↗</a></aside></div><div class="writing-bottom"><span>KEEP IT SAFE</span><p>Browser data can disappear if site data is cleared. Export the JSON archive regularly and keep copies of important pieces outside this browser.</p></div></section></main><footer><a href="index.html">← Threshold</a></footer><script src="desk.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Writing Desk · What the Woods Keep</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-art page-write">
+<header class="topbar">
+  <a class="wordmark" href="index.html">✳ What the Woods Keep</a>
+  <nav>
+    <a href="index.html">Threshold</a>
+    <a href="forces.html">Forces</a>
+    <a href="seasons.html">Seasons</a>
+    <a href="writings.html">Writings</a>
+    <a href="sky.html">Sky &amp; study</a>
+    <a href="art.html">Art</a>
+    <a href="formation.html">Formation</a>
+    <a href="library.html">Library</a>
+    <a href="write.html">Writing desk</a>
+  </nav>
+</header>
 
+<main class="desk-page">
+  <section class="section-wrap">
+    <div class="section-label">THE NOTEBOOK</div>
+    <h1 class="desk-title">Catch it<br><em>while it’s here.</em></h1>
+
+    <div class="article-body">
+      <p>
+        No opening paragraph required. Start with the thing you keep circling. Drafts stay in this browser until you clear the data. For anything you want to keep, download it and put a copy somewhere that does not depend on this machine.
+      </p>
+    </div>
+
+    <div class="desk-grid">
+      <section class="editor">
+        <div class="draft-tools">
+          <button id="new-draft">New note</button>
+          <button id="export-all">Export all drafts</button>
+          <label class="import-button">Import archive
+            <input id="import-all" type="file" accept="application/json">
+          </label>
+        </div>
+
+        <div id="draft-list" class="draft-list" aria-label="Saved drafts">
+          <p class="small-note">No saved drafts yet.</p>
+        </div>
+
+        <label for="draft-title">Title, question, or first words</label>
+        <input id="draft-title" placeholder="What was I thinking about?" maxlength="120">
+
+        <div class="editor-meta">
+          <label for="draft-body">Write here</label>
+          <span id="word-count">0 words</span>
+        </div>
+        <textarea id="draft-body" placeholder="Start in the middle if that is where you are."></textarea>
+
+        <div class="editor-tools">
+          <button id="save-draft">Save</button>
+          <button id="download-draft">Download this note (.md)</button>
+          <button id="delete-draft">Delete</button>
+          <span id="save-state" role="status">Saved in this browser</span>
+        </div>
+      </section>
+
+      <aside class="desk-guide">
+        <span class="guide-number">A NOTE TO MYSELF</span>
+        <h2>It can be<br><em>unfinished.</em></h2>
+        <p>
+          Keep the sentence that embarrasses you. Keep the doubt beside the conviction. If a thought disappears, write what you remember of its shape.
+        </p>
+        <hr>
+        <span class="guide-number">TO MAKE IT LAST</span>
+        <p>
+          Browser storage is convenient and fragile. When a note matters, download the Markdown file. You can later drop it into the repository or copy it into a new page under Writings. That is the only way the words leave this particular machine.
+        </p>
+        <hr>
+        <a href="writings.html">Open the public notebook ↗</a>
+      </aside>
+    </div>
+
+    <div class="writing-bottom">
+      <span>KEEP IT SAFE</span>
+      <p>
+        Export the full archive from time to time. Site data can disappear if the browser is cleared or the device changes. The download is the real copy.
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <a href="index.html">← Threshold</a>
+</footer>
+<script src="desk.js"></script>
+</body>
+</html>
